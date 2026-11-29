@@ -60,7 +60,7 @@ safe_divide(None, 5)
 # 4. Getting the error message with `as`         (~2 min)
 # ---------------------------------------------------------------
 print("\n4. Reading the error message:")
-numbers = [10, 20, 30]
+numbers = [100, 200, 300]
 try:
     print(numbers[5])
 except IndexError as e:
